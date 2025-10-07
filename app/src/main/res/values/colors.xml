@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primárias -->
+    <color name="colorPrimary">#001F54</color> <!-- Azul marinho -->
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <!-- Secundária -->
+    <color name="colorSecondary">#9BE6FB</color> <!-- Azul claro destaque -->
+    <color name="colorOnSecondary">#000000</color>
+
+    <!-- Fundo -->
+    <color name="colorBackground">#F5F5F5</color> <!-- Cinza claro -->
+    <color name="colorOnBackground">#000000</color>
+
+    <!-- Header / BottomNav -->
+    <color name="colorHeader">#000000</color>
+    <color name="colorOnHeader">#FFFFFF</color>
+    <color name="colorBottomNavBackground">#000000</color>
+    <color name="colorBottomNavIcon">#B0B0B0</color> <!-- Cinza claro -->
+    <color name="colorBottomNavIconSelected">#9BE6FB</color> <!-- Azul claro -->
+
+    <!-- Superfícies -->
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnSurface">#000000</color>
+
+    <!-- Texto secundário -->
+    <color name="colorSecondaryText">#666666</color>
+
+    <!-- Links -->
+    <color name="colorLink">#0033CC</color> <!-- Azul link "Esqueceu seu e-mail?" -->
+
+    <!-- Erro -->
+    <color name="colorError">#B00020</color>
+    <color name="colorOnError">#FFFFFF</color>
+</resources>
